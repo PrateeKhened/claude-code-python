@@ -28,18 +28,18 @@ def main():
                     "name": "Read",
                     "description": "Read and return the contents of a file",
                     "parameters": {
-                    "type": "object",
-                    "properties": {
-                        "file_path": {
-                        "type": "string",
-                        "description": "The path to the file to read"
-                        }
+                        "type": "object",
+                        "properties": {
+                            "file_path": {
+                                "type": "string",
+                                "description": "The path to the file to read"
+                            }
+                        },
+                        "required": ["file_path"]
                     },
-                    "required": ["file_path"]
-                    }
-                }
+                },
             }
-        ]
+        ],
     )
 
     if not chat.choices or len(chat.choices) == 0:
